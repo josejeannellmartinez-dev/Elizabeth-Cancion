@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7e9e9">
+<title>Para Elizabeth ♡</title>
+<style>
+:root{--rose:#b85f75;--ink:#49343a;--paper:#fffaf8;--soft:#f5e6e5}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#fff8f5 0,#f4e4e5 55%,#ead5dc 100%);color:var(--ink);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
+main{width:min(920px,92%);margin:34px auto 60px}
+.hero{text-align:center;padding:38px 18px 28px}
+.eyebrow{font:600 11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#a36b79}
+h1{font-size:clamp(42px,9vw,76px);font-weight:400;margin:12px 0 8px;color:#8e4d60}
+.subtitle{font-style:italic;font-size:18px;color:#8d7379}
+.card{background:rgba(255,250,248,.88);border:1px solid rgba(184,95,117,.18);border-radius:26px;padding:clamp(18px,4vw,34px);box-shadow:0 18px 55px #80505a18;margin:22px 0}
+.cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.cover img{width:100%;display:block;border-radius:18px;box-shadow:0 12px 35px #4c283333}
+h2{font-weight:400;color:#965267;font-size:29px;margin:0 0 10px}
+.artist{font:13px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#a17e85}
+.note{font-size:18px;line-height:1.8}
+button,.listen{display:inline-block;border:0;background:#a95770;color:white;text-decoration:none;border-radius:30px;padding:14px 22px;font:600 13px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;margin-top:12px;transition:.2s}
+button:hover,.listen:hover{background:#88475e;transform:translateY(-2px)}
+.player{margin-top:22px;overflow:hidden;border-radius:18px;aspect-ratio:16/9;background:#25191d}
+.player iframe{width:100%;height:100%;border:0}
+.lyrics{text-align:center}
+.lyrics blockquote{font-size:clamp(22px,4vw,32px);font-style:italic;line-height:1.55;color:#965267;margin:22px auto;max-width:620px}
+.small{font:12px Arial,sans-serif;color:#987f85;line-height:1.7}
+.letter{text-align:center}
+.letter p{font-size:19px;line-height:1.9;max-width:650px;margin:14px auto}
+.hidden-message{display:none;margin-top:18px;padding:22px;border-radius:18px;background:#f8eeee;animation:fade .6s ease}
+footer{text-align:center;color:#9d7c84;font:12px Arial,sans-serif;padding:22px}
+.heart{color:#bd6d80}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:650px){main{margin-top:12px}.cover{grid-template-columns:1fr}.cover img{max-width:360px;margin:auto}.cover-copy{text-align:center}.card{border-radius:20px}.hero{padding-top:28px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="eyebrow">Una pequeña sorpresa para</div>
+    <h1>Elizabeth</h1>
+    <div class="subtitle">Hay canciones que parecen hablar de alguien en particular… ♡</div>
+  </header>
+
+  <section class="card cover">
+    <img src="https://img.youtube.com/vi/AFKGGGnpTys/maxresdefault.jpg" alt="Portada del video Tu Aprendiz, de José y el Toro">
+    <div class="cover-copy">
+      <div class="artist">José y el Toro</div>
+      <h2>Tu Aprendiz</h2>
+      <p class="note">Porque hay personas que hacen que uno quiera volver a creer en el amor, aprender cosas nuevas y escribir una historia bonita desde cero.</p>
+      <a class="listen" href="https://www.youtube.com/watch?v=AFKGGGnpTys" target="_blank" rel="noopener">Escuchar la canción ♫</a>
+    </div>
+  </section>
+
+  <section class="card lyrics">
+    <div class="eyebrow">Una frase para ti</div>
+    <blockquote>“Yo quiero ser tu aprendiz”</blockquote>
+    <p class="small">La letra completa pertenece a su autor. Puedes leerla aquí:</p>
+    <a class="listen" href="https://www.cifraclub.com/jose-y-el-toro/tu-aprendiz/letra/" target="_blank" rel="noopener">Leer la letra completa</a>
+    <div class="player">
+      <iframe src="https://www.youtube-nocookie.com/embed/AFKGGGnpTys?rel=0" title="Tu Aprendiz - José y el Toro" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section class="card letter">
+    <div class="eyebrow">Unas palabras para ti</div>
+    <h2>Elizabeth, esto es para ti ♡</h2>
+    <p>Quería compartir contigo esta canción porque tiene algo especial. A veces una melodía logra decir lo que cuesta poner en palabras, y esta me hizo pensar en ti.</p>
+    <button type="button" onclick="document.getElementById('message').style.display='block';this.style.display='none'">Abrir mi mensajito</button>
+    <div class="hidden-message" id="message">
+      <p>Ojalá la escuches con una sonrisa. No es solo una canción que quería enseñarte; es una pequeña forma de decirte que me alegra tenerte en mi vida.</p>
+      <p class="heart">Con cariño ♡</p>
+    </div>
+  </section>
+  <footer>Hecho con cariño, especialmente para Elizabeth <span class="heart">♥</span></footer>
+</main>
+</body>
+</html>
